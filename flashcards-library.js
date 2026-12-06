@@ -438,7 +438,7 @@ window.LIBRARY = {
             "No compensation owed. No negative easements by prescription (no use to point to).",
             "Owner's defense: post a sign granting permission, so the use isn't adverse.",
           ],
-          src: "Cal. driveway case (Warsaw v. Chicago Metallic Ceilings?) · 5-year period there",
+          src: "Cal. driveway case · 5-year period there",
         },
         {
           id: "ease-grant", topic: "Easements",
@@ -624,15 +624,13 @@ window.LIBRARY = {
           ],
         },
         {
-          id: "pocono-abandonment", topic: "Abandonment", back: "Elements",
-          q: "What is required to abandon personal property?",
-          elements: [
-            "Voluntary relinquishment — owner gives up all right, title, claim and possession",
-            "Intent to end ownership",
-            "Not vesting it in anyone else",
-            "Intent not to reclaim it",
+          id: "abandon-personal", topic: "Abandonment",
+          q: "How do you abandon personal property?",
+          a: "Just give it up: throw it in the trash, donate it.",
+          more: [
+            "Some things you can't just dump (medical waste, household chemicals, electronics). Sometimes you have to pay to dispose.",
+            "Compare: real property can't be abandoned at all.",
           ],
-          src: "Pocono Springs",
         },
         {
           id: "appurtenant-gross", topic: "Easements",
@@ -734,7 +732,6 @@ window.LIBRARY = {
             "Buying from A1 is fine. Acquiring by adverse possession: no vertical privity. Renting isn't complete succession (you don't own it).",
             "Complete succession is required for the burden, not the benefit.",
             "Only real covenants need privity. Equitable servitudes need neither.",
-            "The Restatement (Third) of Servitudes drops most privity requirements. The traditional rule is the one to know.",
           ],
         },
         {
@@ -765,20 +762,12 @@ window.LIBRARY = {
           ],
         },
         {
-          id: "notice-donees", topic: "Covenants", tag: "Notice",
-          q: "Can an heir or a donee escape an unrecorded covenant through the recording act?",
-          a: "No. Recording acts protect only purchasers for value, and heirs and donees paid nothing.",
-          more: [
-            "Picture it: Ann never recorded her promise to Ben. A buyer from Ann might take free of it. Dev, who inherited, can't.",
-          ],
-        },
-        {
           id: "terminate-covenants", topic: "Covenants", back: "Ways",
           q: "How can a covenant be terminated?",
           elements: [
             "Agreement",
             "Built-in expiration date",
-            "Changed circumstances — alone isn't enough; the covenant is unenforceable if the changes render it obsolete or useless, or make enforcement inequitable (Bolotin)",
+            "Changed circumstances — alone isn't enough; the covenant is unenforceable if the changes render it obsolete or useless, or make enforcement inequitable",
             "Abandonment — widespread violations that erode the general plan, habitual and substantial (Peckham v. Milroy)",
           ],
         },
@@ -1269,42 +1258,22 @@ window.LIBRARY = {
           a: "The 14th Amendment reaches only state action. A private agreement isn't state action, but a court enforcing it is.",
           more: [
             "Worry: if enforcing a contract is state action, almost everything is.",
-            "So courts never took it that far. <em>Shelley</em> is mostly confined to its facts: race, and a court forcing a willing buyer and seller apart.",
-          ],
-        },
-        {
-          id: "shelley-damages", topic: "Right to exclude", tag: "Shelley · damages",
-          q: "After <em>Shelley</em>, can neighbors sue for money damages when someone breaches a racial covenant?",
-          a: "No. A court awarding damages is state action too (<em>Barrows v. Jackson</em>, 1953).",
-          more: [
-            "Picture it: the neighbors can't evict the Black buyers, so they sue the white seller for breach instead. Also barred.",
-            "Result: racial covenants are “valid but unenforceable.” Many are still sitting in land records today.",
           ],
         },
         {
           id: "fha", topic: "Right to exclude",
           q: "What does the Fair Housing Act prohibit?",
-          a: "Discrimination in selling or renting a dwelling, or in its terms, based on race, color, religion, sex, national origin, disability, or familial status.",
+          a: "Discrimination in selling or renting a dwelling, or in its terms, based on a protected class (race, religion, color, sex, etc.). Check each jurisdiction's classes.",
           more: [
             "Picture it: A landlord refuses to rent because of the applicant's race.",
             "Fills <em>Shelley</em>'s gap: <em>Shelley</em> only stops courts. The FHA (1968) regulates private landlords and sellers directly.",
           ],
         },
         {
-          id: "fha-familial", topic: "Right to exclude", tag: "FHA",
-          q: "Does the Fair Housing Act protect families with children?",
-          a: "Yes. “Familial status” (a household with kids under 18) is a protected class.",
-          more: [
-            "Added in 1988, along with disability.",
-            "Picture it: “Adults only” or “No children” in a rental listing is a violation.",
-          ],
-        },
-        {
           id: "fha-exceptions", topic: "Right to exclude", tag: "FHA · exceptions", back: "Exceptions",
           q: "What does the Fair Housing Act not reach?",
           elements: [
-            "Mrs. Murphy exception — 4 or fewer units, and the owner lives in one (but not advertising)",
-            "Single-family houses — an owner of 3 or fewer, selling or renting without a broker",
+            "Mrs. Murphy exception — a small multi-family home where the owner lives (but not advertising)",
             "Roommate selection — not a “dwelling” in the narrow sense, to avoid constitutional problems",
           ],
           more: [
@@ -1313,23 +1282,12 @@ window.LIBRARY = {
           ],
         },
         {
-          id: "fha-mrs-murphy", topic: "Right to exclude", tag: "FHA · exceptions",
-          q: "Why does the Mrs. Murphy exception exist?",
-          a: "Congress let an owner who shares a small building with her tenants choose who lives a wall away.",
-          more: [
-            "Picture it: Rosa owns a three-unit building and lives in one. She can quietly pass on an applicant and the FHA leaves it alone.",
-            "It covers the choice of tenant only, not what she says or publishes (next card).",
-          ],
-        },
-        {
           id: "fha-ads", topic: "Right to exclude", tag: "FHA · ads",
-          q: "Rosa qualifies for the Mrs. Murphy exception and posts “Apartment for rent. No children.” Does she violate the FHA?",
-          a: "Yes. The ban on discriminatory ads and statements applies to everyone, exempt or not.",
+          q: "Rosa lives in her small three-unit building, so the Mrs. Murphy exception covers her choice of tenants. She posts “Apartment for rent. Christians only.” Does she violate the FHA?",
+          a: "Yes. The Mrs. Murphy exception doesn't cover advertising.",
           more: [
-            "She can choose, but she can't say it. Telling an applicant “I don't rent to families” violates it too.",
-            "The ad alone is the violation. No family has to apply or be turned away.",
-            "Why: a public “No children” tells every family reading it they're unwelcome. That harm is different from one private choice.",
-            "Check two things separately: does an exception cover the refusal? Did the owner say or publish anything?",
+            "She can quietly choose her tenant, but she can't advertise the preference.",
+            "Check two things separately: does the exception cover the refusal? Did the owner advertise?",
           ],
         },
 
@@ -1512,14 +1470,6 @@ window.LIBRARY = {
             "Compare: <em>Shelley</em>: covenants and courts.",
           ],
           src: "Ch. 1848",
-        },
-        {
-          id: "tulk-why", topic: "Covenants", tag: "Tulk · reasoning",
-          q: "Why did <em>Tulk</em> enforce the promise without privity?",
-          a: "Otherwise a buyer could pay a low price for restricted land, then sell it free of the restriction for a profit.",
-          more: [
-            "Compare: “Pricing in”: the buyer already got the discount, so dropping the restriction is a windfall.",
-          ],
         },
         {
           id: "pricing-in", topic: "Covenants",
@@ -1726,7 +1676,7 @@ window.LIBRARY = {
           q: "Rule against perpetuities",
           a: "No interest is good unless it must vest, if at all, within 21 years after the death of a life in being at the interest's creation.",
           more: [
-            "Most states have abandoned it (often for a 90-year wait-and-see). New York keeps the common-law rule.",
+            "Most states have rejected it, often for a simpler 90-year rule. New York keeps the common-law rule.",
           ],
         },
         {
@@ -1967,7 +1917,8 @@ window.LIBRARY = {
           a: "Default rule: tenant takes the premises as is. No implied warranty of fitness, and rent is owed even if the place proves unsuitable.",
           more: [
             "Picture it: A podcaster rents a place that turns out to be loud. Still owes rent.",
-            "Parties can add an express warranty. Fraud is an exception.",
+            "Only a default rule: parties can add an express warranty. Express warranties are rare because people rarely ask, not because the law disfavors them.",
+            "Limit: fraud. If the landlord knew it was loud and said it was quiet, caveat lessee doesn't apply.",
             "Compare: <em>Javins</em> reverses this for housing.",
           ],
         },
@@ -1995,6 +1946,10 @@ window.LIBRARY = {
           id: "javins-facts", topic: "Leases", tag: "Javins · facts",
           q: "In <em>Javins</em>, what did the tenants allege?",
           a: "Code violations that arose after move-in because the landlord wouldn't repair. They didn't allege defects at move-in, to avoid the illegal-lease doctrine.",
+          more: [
+            "Illegal lease doctrine: leasing a unit that isn't up to code on move-in day is an illegal lease.",
+            "\"Fine at move-in\" was almost certainly a legal fiction: strategic litigation aimed at getting a new implied warranty.",
+          ],
         },
         {
           id: "javins-why", topic: "Leases", back: "Court's rationales",
@@ -2011,6 +1966,64 @@ window.LIBRARY = {
           ],
         },
         {
+          id: "caveat-why", topic: "Leases", tag: "Caveat lessee · policy",
+          q: "Why might caveat lessee make sense?",
+          a: "Ask who should bear the risk that the place is unsuitable. The tenant knows what the tenant needs and what to ask, so put the burden of asking on the tenant (information asymmetry).",
+          more: [
+            "Picture it: the podcaster is the one who knows quiet matters, so the podcaster should ask \"is it quiet?\"",
+            "Still harsh: a commercial tenant could sign a 20- or 30-year lease and then discover it won't work.",
+          ],
+        },
+        {
+          id: "lease-conveyance", topic: "Leases",
+          q: "Why did the old rules put repairs on the tenant and give landlords no duty to mitigate?",
+          a: "A lease was treated as a conveyance: the landlord handed over the land for the term and kept no possessory rights, so he couldn't come in to repair or be asked to manage it.",
+          more: [
+            "<em>Javins</em> and <em>Sommer</em> both replace this view: a lease is \"like any other contract.\"",
+          ],
+        },
+        {
+          id: "javins-internalize", topic: "Leases", tag: "Javins · Lee's take",
+          q: "Why is \"tenants move often\" <em>Javins</em>'s strongest rationale?",
+          a: "Internalizing. A repair lasts 10 years; the tenant stays 2–3. A repairing tenant hands the landlord a windfall or skips the repair. A repairing landlord enjoys all 10 years, so he makes the socially optimal choice.",
+          more: [
+            "Asymmetry of control: the landlord, not the tenant, decides whether to renew.",
+            "A student's extra reason: some repairs need coordination across apartments, and the landlord is better placed to coordinate.",
+            "Compare: internalizing vs. externalizing (tragedy of the commons).",
+          ],
+        },
+        {
+          id: "javins-critiques", topic: "Leases", tag: "Javins · Lee's take", back: "Lee's critiques",
+          q: "Lee's critiques of <em>Javins</em>'s other rationales",
+          elements: [
+            "Repair skill and complex housing — red herrings: landlords are city dwellers too and hire a professional; the real question is who pays",
+            "Bargaining power — the problem isn't the form lease, it's that every landlord offers the same terms (lack of competition)",
+            "Discrimination — better fixes (public housing, vouchers, anti-discrimination laws) are beyond a court's power, so this is a second-best solution",
+            "City-wide harm — if the whole city benefits, why shouldn't the whole city pay? (a preview of takings)",
+          ],
+        },
+        {
+          id: "javins-oddity", topic: "Leases", tag: "Javins · oddity",
+          q: "What's odd about <em>Javins</em> treating a lease \"like any other contract\"?",
+          a: "Ordinary contract terms can be bargained away, but the warranty of habitability is unwaivable (a mandatory rule).",
+          more: [
+            "Picture it: a tenant who fixes apartments for a living can't trade her own repairs for a rent discount.",
+            "Breach excuses rent fully, or partly for a partial breach (not up to code, but not far off).",
+            "Habitability = the housing code. \"The law of the course is the law of the casebook.\"",
+          ],
+        },
+        {
+          id: "blackett-why", topic: "Leases", tag: "Blackett · policy", back: "Why the landlord",
+          q: "Why put the risk of a noisy co-tenant on the landlord (<em>Blackett</em>)?",
+          elements: [
+            "Asymmetry of control — the landlord can write rules into the other tenant's lease; the first tenant can't",
+            "Self-help incentives — a tenant who must bear it may get loud back, or worse",
+          ],
+          more: [
+            "Only works if the landlord can actually control the other tenant. Here the club's lease said no noise could be heard outside, and complaining made it quieter for a while.",
+          ],
+        },
+        {
           id: "constructive-eviction", topic: "Leases", back: "Elements",
           q: "Constructive eviction",
           elements: [
@@ -2020,6 +2033,8 @@ window.LIBRARY = {
           ],
           more: [
             "Picture it: A noisy neighbor makes the apartment unlivable, so you move out and stop paying.",
+            "“Constructive” as in constructive notice: you weren't actually evicted, but you're treated as if you were. Tenants want it: no more rent.",
+            "Must actually vacate within a reasonable time. You can't stay and refuse to pay.",
             "Effect: the tenant is treated as evicted, so no more rent.",
             "Compare: <em>Blackett</em>.",
           ],
@@ -2051,6 +2066,7 @@ window.LIBRARY = {
           more: [
             "Picture it: Starbucks leaves a small landlord's building: no duty to mitigate. A big complex re-lets your apartment: duty.",
             "The breaching tenant pays the landlord's reasonable re-letting costs.",
+            "Even without a duty, most landlords re-let anyway: the breaching tenant may be judgment-proof.",
           ],
         },
 
