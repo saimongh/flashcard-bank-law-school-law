@@ -41,10 +41,8 @@
         "Intent to the result — purpose (D wanted it) or substantial certainty (a reasonable person in D's position would believe the result was substantially certain to follow)",
       ],
       more: [
-        "No hostile intent or desire to harm needed. Intending the touch is enough (the coworker massage case).",
-        "The line with negligence: a known, foreseeable risk is negligence. It becomes intent only at substantial certainty.",
-        "Picture it: a shy coworker gets a teasing lunch-break hug and ends up with facial paralysis. The hug was intended, but no one would think paralysis was substantially certain, so the claim can go forward as negligence.",
-        "Which result? Single intent: the contact. Dual intent: a harmful or offensive contact.",
+        "Courts are split between dual intent and single intent",
+        "Short of substantial certainty isn't intent: a known risk is recklessness; a foreseeable one is negligence.",
       ],
     },
     {
