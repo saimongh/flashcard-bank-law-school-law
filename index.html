@@ -174,15 +174,17 @@
       <button class="link" id="reset">Reset progress</button>
     </div>
     <div class="keys">
-      <kbd>space</kbd> flip &nbsp; <kbd>←</kbd> <kbd>→</kbd> move &nbsp; <kbd>K</kbd> got it / back to pool &nbsp; <kbd>R</kbd> review &nbsp; <kbd>S</kbd> shuffle &nbsp; <kbd>1</kbd>–<kbd>5</kbd> subject
+      <kbd>space</kbd> flip &nbsp; <kbd>←</kbd> <kbd>→</kbd> move &nbsp; <kbd>K</kbd> got it / back to pool &nbsp; <kbd>R</kbd> review &nbsp; <kbd>S</kbd> shuffle &nbsp; <kbd>1</kbd>–<kbd>6</kbd> subject
     </div>
   </div>
 </div>
 
 <script>
-/* The cards live in flashcards-library.js (same folder). This file never needs editing. */
+/* Each class has its own deck file in the decks/ folder. This file never needs editing,
+   except to add a brand-new class to DECK_ORDER. */
 (() => {
-  const LIBRARY_FILE = "flashcards-library.js";
+  const DECK_DIR = "decks/";
+  const DECK_ORDER = ["torts", "property", "crim", "civpro", "contracts", "conlaw"];
   const KEY_KNOWN = "flashcards:known";
   const KEY_SUBJECT = "flashcards:subject";
 
@@ -274,7 +276,8 @@
     document.body.classList.toggle("reviewing", reviewing);
 
     if (!d.length) {
-      const msg = !cards().length ? "No cards yet."
+      const msg = subj().missing ? `Couldn't load ${DECK_DIR}${subj().id}.js.`
+        : !cards().length ? "No cards yet."
         : reviewing ? "Nothing marked “got it” here yet."
         : cards().some(inTopic) ? "All caught up." : "No cards here.";
       stage.innerHTML = `<div class="empty">${msg}</div>`;
@@ -379,9 +382,14 @@
   }
 
   function boot() {
-    const lib = window.LIBRARY;
-    if (!lib || !Array.isArray(lib.subjects) || !lib.subjects.length) return fail(`Couldn't read ${LIBRARY_FILE}.`);
-    SUBJECTS = lib.subjects.map(s => ({ ...s, cards: Array.isArray(s.cards) ? s.cards : [] }));
+    const decks = window.DECKS || {};
+    SUBJECTS = DECK_ORDER.map(id => {
+      const d = decks[id];
+      return d
+        ? { ...d, id, cards: Array.isArray(d.cards) ? d.cards : [] }
+        : { id, name: id, cards: [], missing: true };
+    });
+    if (SUBJECTS.every(s => s.missing)) return fail(`Couldn't load any decks. Keep the ${DECK_DIR} folder next to this page.`);
 
     known = new Set(read(KEY_KNOWN, []));
     // carry over progress from the old standalone Property deck
@@ -393,12 +401,14 @@
     setSubject(saved === -1 ? 0 : saved);
   }
 
-  // load the library fresh every visit, so GitHub edits show up right away
-  const s = document.createElement("script");
-  s.src = `${LIBRARY_FILE}?v=${Date.now()}`;
-  s.onload = boot;
-  s.onerror = () => fail(`Couldn't load ${LIBRARY_FILE}. Keep it in the same folder as this page.`);
-  document.head.appendChild(s);
+  // load every deck fresh each visit, so GitHub edits show up right away
+  const v = Date.now();
+  Promise.all(DECK_ORDER.map(id => new Promise(done => {
+    const s = document.createElement("script");
+    s.src = `${DECK_DIR}${id}.js?v=${v}`;
+    s.onload = s.onerror = done;   // a missing deck shouldn't block the others
+    document.head.appendChild(s);
+  }))).then(boot);
 })();
 </script>
 </body>
