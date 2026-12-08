@@ -584,6 +584,21 @@
         "Picture it, no duty: a mother arrives after the accident and sees her injured child.",
       ],
     },
+         {
+      id: "nied-bystander", topic: "Unintentional", tag: "Negligence · emotional harm", back: "Elements",
+      q: "Bystander recovery: watching a loved one get hurt",
+      elements: [
+        "Close relationship — closely related to the victim (parent, child, spouse)",
+        "Present and aware — at the scene when it happens, and aware then that it's injuring the victim",
+        "Serious distress — beyond what a disinterested witness would feel",
+      ],
+      more: [
+        "This is negligent infliction (NIED), not IIED: the driver was careless, not trying to cause distress.",
+        "Picture it, recovery: a mother watches a car hit and kill her daughter.",
+        "Picture it, no recovery: a mother hears her son was hit and rushes over to find him unconscious. She didn't see it happen.",
+        "The first case treated these as flexible factors; the later case made them strict requirements.",
+      ],
+    },
     {
       id: "duty-economic-loss", topic: "Unintentional", tag: "Negligence · duty", back: "Rule",
       q: "Is there a duty to avoid pure economic loss?",
