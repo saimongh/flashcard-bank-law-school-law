@@ -248,10 +248,14 @@
     },
     {
       id: "ttc-vs-conversion", topic: "Trespass to chattels & conversion", tag: "Connection", back: "Compare",
-      q: "Trespass to chattels or conversion?",
-      a: "If the interference is \"serious,\" it's conversion. Otherwise it's trespass to chattels.",
+      q: "Trespass to chattels or conversion? Look at the damage.",
+      elements: [
+        "Trespass to chattels — dispossession, impairment, or deprivation of use for a substantial time. Remedy: cost of repair or substitute",
+        "Conversion — substantial injury to the chattel or significant dispossession of P. Remedy: full, fair value at the time of conversion",
+      ],
       more: [
-        "Trespass to chattels: cost of repair or substitute. Conversion: full value.",
+        "Same kind of act. If the damage is \"serious,\" it's conversion.",
+        "Picture it: an insurer locks an agent out of his own emails and customer files for good. Significant dispossession, so conversion.",
       ],
     },
 
@@ -487,9 +491,9 @@
       ],
     },
 
-    /* ── Unintentional ── */
+    /* ── Ordinary duty ── */
     {
-      id: "negligence", topic: "Unintentional",
+      id: "negligence", topic: "Ordinary duty",
       q: "Negligence",
       elements: [
         "Duty",
@@ -500,7 +504,7 @@
       ],
     },
     {
-      id: "duty-misfeasance", topic: "Unintentional", tag: "Negligence · duty", back: "Rule",
+      id: "duty-misfeasance", topic: "Ordinary duty", tag: "Negligence · duty", back: "Rule",
       q: "When is there a duty?",
       a: "Duty is assumed to be universal, except for no-duty scenarios courts have carved out: rescue, economic loss, NIED, premises.",
       more: [
@@ -508,7 +512,14 @@
       ],
     },
     {
-      id: "duty-nonfeasance", topic: "Unintentional", tag: "Negligence · duty", back: "Exceptions",
+      id: "neg-injury", topic: "Ordinary duty", tag: "Negligence · injury", back: "Rule",
+      q: "What establishes injury for negligence?",
+      a: "Damage to body or property; economic loss within an exception to the economic loss rule; emotional injury within the NIED rules.",
+    },
+    
+    /* ── Rescue ── */
+    {
+      id: "duty-nonfeasance", topic: "Rescue", tag: "Negligence · duty", back: "Exceptions",
       q: "Is there a duty to rescue?",
       a: "As a rule, no. Exceptions:",
       elements: [
@@ -521,22 +532,20 @@
         "Picture it, duty: a customer collapses inside a fast-food restaurant.",
       ],
     },
+    
+    /* ── Economic loss ── */
     {
-      id: "duty-premises", topic: "Unintentional", tag: "Negligence · duty", back: "Traditional approach",
-      q: "What duty do premises owners owe?",
-      elements: [
-        "Invitee — reasonably safe premises",
-        "Licensee — reasonably safe premises, or warning of non-obvious dangers D knows or reasonably should know of",
-        "Trespasser — refrain from willful or wanton harm",
-      ],
+      id: "duty-economic-loss", topic: "Economic loss", tag: "Negligence · duty", back: "Rule",
+      q: "Is there a duty to avoid pure economic loss?",
+      a: "Majority: no, without a special relationship (accountant, attorney, broker). Minority: yes, if the loss is foreseeable to a limited, identifiable class.",
       more: [
-        "Child trespassers: heightened duty (attractive nuisance; modern rule: if children are known to come on the land).",
-        "Modern (California) approach: duty owed to all except flagrant trespassers.",
-        "Picture it: a man falls through the roof next to a bar he'd entered. Trespasser.",
+        "Picture it: a truck crash closes an overpass, and a nearby motel loses customers. No recovery.",
       ],
     },
+    
+    /* ── NIED ── */
     {
-      id: "duty-nied", topic: "Unintentional", tag: "Negligence · duty", back: "When there's a duty",
+      id: "duty-nied", topic: "NIED", tag: "Negligence · duty", back: "When there's a duty",
       q: "When is there a duty for emotional harm with no physical impact?",
       elements: [
         "Physical result — the trauma causes physical symptoms",
@@ -549,8 +558,8 @@
         "Picture it, no duty: a mother arrives after the accident and sees her injured child.",
       ],
     },
-         {
-      id: "nied-bystander", topic: "Unintentional", tag: "Negligence · emotional harm", back: "Elements",
+    {
+      id: "nied-bystander", topic: "NIED", tag: "Negligence · emotional harm", back: "Elements",
       q: "Bystander recovery: watching a loved one get hurt",
       elements: [
         "Close relationship — closely related to the victim (parent, child, spouse)",
@@ -564,68 +573,58 @@
         "The first case treated these as flexible factors; the later case made them strict requirements.",
       ],
     },
+    
+    /* ── Premises liability ── */
     {
-      id: "duty-economic-loss", topic: "Unintentional", tag: "Negligence · duty", back: "Rule",
-      q: "Is there a duty to avoid pure economic loss?",
-      a: "Majority: no, without a special relationship (accountant, attorney, broker). Minority: yes, if the loss is foreseeable to a limited, identifiable class.",
-      more: [
-        "Picture it: a truck crash closes an overpass, and a nearby motel loses customers. No recovery.",
-      ],
-    },
-    {
-      id: "licensee-duty", topic: "Unintentional", tag: "Premises · licensee",
-      q: "When does a possessor owe a licensee a duty to warn?",
+      id: "premises-approaches", topic: "Premises liability", tag: "Premises · duty", back: "Two approaches",
+      q: "What duty do premises owners owe?",
       elements: [
-        "Knowledge — possessor knows, or has reason to know, of the condition (no duty to inspect)",
-        "Hidden — licensee not expected to discover it or appreciate the risk",
-        "Unreasonable risk — more than the ordinary risks of everyday objects",
+        "Traditional (tripartite) — the duty depends on whether P is an invitee, licensee, or trespasser",
+        "Modern (California) — a duty of reasonable care to all, except flagrant trespassers",
       ],
       more: [
-        "All are fact questions for the jury, judged objectively. Judge decides only if reasonable minds couldn't differ.",
-        "A spoken warning is enough. No sign required.",
+        "Picture it, modern rule: a guest cuts his hand on a cracked bathroom faucet the host knew about. Status doesn't decide it.",
       ],
     },
     {
-      id: "licensee-hidden", topic: "Unintentional", tag: "Premises · licensee", back: "Factors",
-      q: "How do you decide whether a danger is hidden from a licensee?",
-      a: "Would a reasonable person in the licensee's position, paying ordinary attention, see the condition and understand the risk?",
+      id: "premises-invitee", topic: "Premises liability", tag: "Premises · invitee", back: "Rule",
+      q: "Invitee: who, and what duty?",
+      a: "Someone invited to enter or remain as a member of the public, or for the owner's business or institutional interest. D must provide reasonably safe premises.",
+    },
+    {
+      id: "premises-licensee", topic: "Premises liability", tag: "Premises · licensee", back: "Rule",
+      q: "Licensee: who, and what duty?",
+      a: "Someone who enters for their own purposes with the owner's express or implied permission. D must provide reasonably safe premises, or warn of non-obvious dangers D knows or reasonably should know of.",
+    },
+    {
+      id: "premises-trespasser", topic: "Premises liability", tag: "Premises · trespasser", back: "Rule",
+      q: "Trespasser: what duty?",
+      a: "D must refrain from willful or wanton harm.",
+      more: [
+        "Status can change on the premises. Picture it: a bar customer (an invitee) climbs through an open window onto the roof, steps past a \"NOT AN EXIT\" door, and falls through. On the roof, he's a trespasser.",
+      ],
+    },
+    {
+      id: "premises-children", topic: "Premises liability", tag: "Premises · child trespassers", back: "Rules",
+      q: "What duty is owed to child trespassers?",
       elements: [
-        "Visibility — lighting, size, location, contrast",
-        "Common knowledge — widely known risks are obvious",
-        "Familiarity — licensee's prior visits or experience with the property",
-        "Circumstances — darkness, distractions, rushing, carrying things",
-      ],
-      more: [
-        "Licensee actually knew of the danger → no duty to warn.",
+        "Traditional — heightened duty for attractive nuisances",
+        "Modern — heightened duty if children are known to come on the land",
+        "California — an enhanced duty to child trespassers",
       ],
     },
     {
-      id: "licensee-unreasonable", topic: "Unintentional", tag: "Premises · licensee", back: "Factors",
-      q: "How do you decide whether a condition poses an unreasonable risk?",
+      id: "premises-outside", topic: "Premises liability", tag: "Premises · outside the land", back: "Rule",
+      q: "What duty do owners owe people outside the land?",
       elements: [
-        "Likelihood — how probable is harm?",
-        "Severity — how serious would the harm be?",
-        "Burden — how easy was it to fix or warn?",
-      ],
-      more: [
-        "Serious hidden risk + cheap warning → unreasonable.",
-        "Everyday risks (splinters, ordinary stairs) → not unreasonable.",
+        "Natural condition — generally no duty (exceptions: owner knows of frequent trespass on the parcel, or land next to a public way)",
+        "Non-natural condition — a duty may be owed if the owner uses the land commercially, knows the risk, the risk is obvious, or it comes from the non-natural use",
       ],
     },
+    
+    /* ── Breach ── */
     {
-      id: "licensee-knowledge", topic: "Unintentional", tag: "Premises · licensee", back: "Evidence",
-      q: "How do you show a possessor knew or had reason to know of a danger?",
-      elements: [
-        "Created it — possessor caused the condition",
-        "Prior notice — earlier incidents or complaints",
-        "Personal contact — possessor used or saw the condition",
-      ],
-      more: [
-        "Doesn't count: dangers the possessor would only find by inspecting. Inspection is owed to invitees only.",
-      ],
-    },
-    {
-      id: "breach-ways", topic: "Unintentional", tag: "Negligence · breach", back: "How to prove",
+      id: "breach-ways", topic: "Breach", tag: "Negligence · breach", back: "How to prove",
       q: "What establishes breach?",
       elements: [
         "Special standard — expert testimony",
@@ -639,7 +638,7 @@
       ],
     },
     {
-      id: "breach-reasonable-person", topic: "Unintentional", tag: "Breach · standard", back: "Rule",
+      id: "breach-reasonable-person", topic: "Breach", tag: "Breach · standard", back: "Rule",
       q: "Who is the reasonable person?",
       a: "Objective standard by default: what would an ordinary prudent person do? No allowance for the clumsy or elderly.",
       more: [
@@ -649,7 +648,7 @@
       ],
     },
     {
-      id: "breach-cost-benefit", topic: "Unintentional", tag: "Breach · cost-benefit", back: "Rule",
+      id: "breach-cost-benefit", topic: "Breach", tag: "Breach · cost-benefit", back: "Rule",
       q: "What is the B < PL test?",
       a: "D breached if the burden of the precaution (B) was less than the probability of harm (P) times the gravity of the loss (L).",
       more: [
@@ -657,7 +656,7 @@
       ],
     },
     {
-      id: "breach-custom", topic: "Unintentional", tag: "Breach · custom", back: "Rule",
+      id: "breach-custom", topic: "Breach", tag: "Breach · custom", back: "Rule",
       q: "Does following industry custom prove D wasn't negligent?",
       a: "No. Custom is evidence, not a safe harbor. A whole industry can lag behind.",
       more: [
@@ -666,7 +665,7 @@
       ],
     },
     {
-      id: "breach-per-se", topic: "Unintentional", tag: "Breach · per se", back: "Elements",
+      id: "breach-per-se", topic: "Breach", tag: "Breach · per se", back: "Elements",
       q: "What establishes negligence per se?",
       elements: [
         "Statute sets a standard of conduct",
@@ -679,7 +678,7 @@
       ],
     },
     {
-      id: "res-ipsa", topic: "Unintentional", tag: "Negligence · breach", back: "Elements",
+      id: "res-ipsa", topic: "Breach", tag: "Negligence · breach", back: "Elements",
       q: "<em>Res ipsa loquitur</em>",
       a: "The accident itself raises an inference of negligence.",
       elements: [
@@ -692,8 +691,10 @@
         "Picture it: a patient wakes from surgery with an arm injury. He can use it against the whole surgical team.",
       ],
     },
+    
+    /* ── Causation ── */
     {
-      id: "factual-cause", topic: "Unintentional", tag: "Negligence · causation", back: "Tests",
+      id: "factual-cause", topic: "Causation", tag: "Negligence · causation", back: "Tests",
       q: "Factual cause",
       elements: [
         "One D — but-for: but for D's breach, more probable than not P suffers no injury",
@@ -704,7 +705,7 @@
       ],
     },
     {
-      id: "cause-multiple-ds", topic: "Unintentional", tag: "Factual cause · alternate Ds", back: "Compare",
+      id: "cause-multiple-ds", topic: "Causation", tag: "Factual cause · alternate Ds", back: "Compare",
       q: "Alternate causation: P can't tell which D did it",
       elements: [
         "Two alternate Ds — alternative causation: burden shifts to the Ds to disprove cause",
@@ -717,7 +718,7 @@
       ],
     },
     {
-      id: "policy-cause", topic: "Unintentional", tag: "Negligence · policy cause", back: "Two tests",
+      id: "policy-cause", topic: "Causation", tag: "Negligence · policy cause", back: "Two tests",
       q: "What establishes policy (proximate) cause?",
       elements: [
         "Traditional — was the outcome a natural and probable result of the breach?",
@@ -729,7 +730,7 @@
       ],
     },
     {
-      id: "policy-superseding", topic: "Unintentional", tag: "Policy cause · superseding", back: "Rule",
+      id: "policy-superseding", topic: "Causation", tag: "Policy cause · superseding", back: "Rule",
       q: "When does an intervening cause supersede?",
       elements: [
         "Intervening act foreseeable — not superseding; D still a proximate cause (a pool of spilled gasoline)",
@@ -742,7 +743,7 @@
       ],
     },
     {
-      id: "palsgraf", topic: "Unintentional", tag: "Duty vs. policy cause", back: "Two views",
+      id: "palsgraf", topic: "Causation", tag: "Duty vs. policy cause", back: "Two views",
       q: "Unforeseeable plaintiff: duty or proximate cause?",
       elements: [
         "Cardozo — no duty owed to P outside the foreseeable risk; the judge draws the line (question of law)",
@@ -752,16 +753,10 @@
         "Picture it: a guard's push makes a man drop a package of fireworks, and scales fall on a woman far down the platform.",
       ],
     },
+    
+    /* ── Negligence defenses ── */
     {
-      id: "neg-injury", topic: "Unintentional", tag: "Negligence · injury", back: "Rule",
-      q: "What establishes injury for negligence?",
-      a: "Actual harm to person or property. No nominal damages.",
-      more: [
-        "Pure economic loss and emotional harm with no impact need a special duty (see the duty cards).",
-      ],
-    },
-    {
-      id: "neg-defenses", topic: "Unintentional", tag: "Negligence · defenses",
+      id: "neg-defenses", topic: "Negligence defenses", tag: "Negligence · defenses",
       q: "Comparative and contributory negligence",
       elements: [
         "Contributory — P 1% at fault: complete bar (last clear chance may help)",
@@ -771,7 +766,7 @@
       ],
     },
     {
-      id: "neg-releases", topic: "Unintentional", tag: "Defenses · assumption of risk", back: "Four kinds",
+      id: "neg-releases", topic: "Negligence defenses", tag: "Defenses · assumption of risk", back: "Four kinds",
       q: "Assumption of risk",
       elements: [
         "Express — contracting out of liability: complete bar",
@@ -783,7 +778,7 @@
         "Releases: a skydiving release was enforced; a ski resort's release of all negligence was void as against public policy.",
       ],
     },
-
+    
     /* ── Strict liability ── */
     {
       id: "sl-animals", topic: "Strict liability", tag: "Strict liability · animals", back: "Rule",
