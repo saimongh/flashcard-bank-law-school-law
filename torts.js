@@ -524,7 +524,7 @@
     {
       id: "pain-suffering", topic: "Damages", tag: "Damages", back: "Rule",
       q: "When will a court cut a pain-and-suffering award?",
-      a: "Rarely. Only if it shocks the conscience or suggests passion or prejudice.",
+      a: "courts defer heavily to the jury and will set aside or reduce an award only if it's so high it suggests passion or prejudice.",
       more: [
         "Picture it: bus doors close on a woman's hand and foot, and the bus drags her down the street. A large award stands.",
       ],
