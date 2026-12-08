@@ -81,15 +81,15 @@
         "Close it out: \"[Conduct] is precisely the kind of affront to dignity the offensive-contact prong protects against.\"",
       ],
     },
-    {
+        {
       id: "zone-of-personality", topic: "Assault & battery", tag: "Battery · contact", back: "Definition",
       q: "Zone of personality",
-      a: "Anything that, if touched, violates P's reasonable sense of bodily integrity and dignity.",
+      a: "Objects so closely connected to P's body that touching them counts as touching P.",
       more: [
-        "Test: was P physically connected to the object (wearing, holding, carrying, riding) when D touched it?",
+        "Test: was P wearing, holding, carrying, or riding it when D touched it?",
         "Counts: clothes P has on, a plate in hand, a bag on P's shoulder, a cane, the horse P is riding.",
         "Doesn't count: the same bag set down across the room. That's trespass to chattels, not battery.",
-        "Fisher v. Carrousel Motor Hotel: snatching a plate from P's hand is battery.",
+        "Picture it: a hotel employee snatches a plate out of a guest's hand. Battery, even though he never touched the guest.",
       ],
       src: "Restatement (Second) of Torts § 18 cmt. c",
     },
