@@ -910,21 +910,61 @@
     {
       id: "pl-design", topic: "Strict liability", tag: "Product liability · defect", back: "Two tests",
       q: "What establishes a design defect?",
+      a: "The product, made exactly as intended, is unreasonably dangerous. The question isn't whether D acted unreasonably but whether the PRODUCT is defective in its design.",
       elements: [
-        "Consumer expectation — more dangerous than an ordinary consumer would expect",
-        "Risk-utility (majority) — the design's risks outweigh its benefits; the Restatement (Third) requires a reasonable alternative design",
+        "Consumer expectation — more dangerous than an ordinary consumer would expect. Weakness: consumers often have no expectation to measure against",
+        "Risk-utility (majority) — risk outweighs utility: gravity and likelihood of danger, feasibility and cost of a safer design, downsides of the alternative. Restatement (3d) requires P to show a reasonable alternative design",
       ],
       more: [
-        "Risk-utility weighs: gravity and likelihood of danger, feasibility and cost of a safer design, downsides of the alternative.",
-        "Picture it: a restaurant worker mixes drain-cleaner lye in an aluminum pot and it erupts into his face. The maker has to show the product's utility outweighs its danger.",
+        "Compare manufacturing: that unit differs from the ones made to spec. Design: the spec itself is the problem.",
+        "Critics: risk-utility turns strict liability back into fault.",
+      ],
+    },
+    {
+      id: "pl-design-warnings", topic: "Strict liability", tag: "Design defect · warnings & misuse", back: "Rule",
+      q: "Do adequate warnings, ignored by P, defeat a design defect claim?",
+      a: "No. A product can be so dangerous, and its misuse so foreseeable, that it shouldn't be sold as designed, warnings or not.",
+      elements: [
+        "D must show utility outweighs danger — \"everyone knows it's dangerous\" isn't enough",
+        "P's misuse bars the claim only if it was the sole proximate cause",
+      ],
+      more: [
+        "Picture it: a cook who never read the label mixes drain-cleaner lye in an aluminum pot, and it splashes into his eye. His warning claim was dismissed, but his design claim survived summary judgment.",
       ],
     },
     {
       id: "pl-warning", topic: "Strict liability", tag: "Product liability · defect", back: "Rule",
       q: "What establishes a warning defect?",
-      a: "D knew or should have known of a danger and failed to warn, or warned inadequately.",
+      elements: [
+        "Knowledge — D knew or should have known of a danger when the product is used in a reasonably foreseeable way",
+        "No warning, or an inadequate one",
+        "Causation — the missing or inadequate warning caused P's injury",
+      ],
       more: [
-        "This parallels negligence. Some states impose liability even for dangers D couldn't have known.",
+        "This parallels negligence. Some jurisdictions impose liability even if D couldn't and shouldn't have known.",
+      ],
+    },
+    {
+      id: "pl-warning-adequacy", topic: "Strict liability", tag: "Warning defect · adequacy", back: "Examples",
+      q: "Adequate warning vs. inadequate warning",
+      elements: [
+        "Adequate — like the lye label: named the danger and told the user how to avoid it",
+        "Inadequate — no warning at all, or one that doesn't cover the danger that hurt P",
+      ],
+      more: [
+        "Picture it, adequate: the lye label warned that splash back and serious injury can occur, required goggles and gloves, said never to pour straight into the drain, and said to keep it away from aluminum. The warning claim was dismissed.",
+        "The book gives no fuller test for adequacy than these cases.",
+      ],
+    },
+    {
+      id: "pl-warning-limits", topic: "Strict liability", tag: "Warning defect · limits", back: "Two ways it fails",
+      q: "When does a warning claim fail, even if the warning was missing?",
+      elements: [
+        "P already knew the danger — so a warning wouldn't have changed anything (no causation)",
+        "D warned through someone it could reasonably rely on to pass it to the user — duty discharged",
+      ],
+      more: [
+        "Picture it: a military-trained hunter buys a rifle off the rack with no manual and shoots himself in the foot. He knew \"never rely on your gun's safety,\" and the maker shipped every rifle with a manual.",
       ],
     },
     {
