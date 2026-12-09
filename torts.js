@@ -512,6 +512,32 @@
       ],
     },
     {
+      id: "foreseeability-duty", topic: "Ordinary duty", tag: "Duty · foreseeability", back: "Rule",
+      q: "How does foreseeability shape duty?",
+      a: "The default is a universal duty: everyone must use reasonable care not to injure others. Foreseeability is how courts extend or limit it.",
+      elements: [
+        "Extends duty — a thing \"reasonably certain to place life and limb in peril when negligently made\" creates a duty to foreseeable users, contract or not",
+        "Limits duty — departing from the universal duty means weighing factors, starting with foreseeability of harm to P",
+      ],
+      more: [
+        "Picture it: a car's wooden wheel collapses under the buyer, who bought from a dealer, not the maker. The maker still owed him care.",
+        "The other factors: certainty of injury, closeness of connection, moral blame, preventing future harm, burden on D and the community, insurance.",
+      ],
+    },
+    {
+      id: "palsgraf", topic: "Ordinary duty", tag: "Duty vs. policy cause", back: "Two views",
+      q: "Unforeseeable plaintiff: no duty, or no proximate cause?",
+      elements: [
+        "Cardozo — duty is relational. \"The risk reasonably to be perceived defines the duty to be obeyed.\" No duty to P outside the orbit of danger. The judge draws the line (question of law)",
+        "Andrews — duty is owed to the world (universal). Foreseeability is one consideration in proximate cause. The jury draws the line (question of fact)",
+      ],
+      more: [
+        "Picture it: a guard's push makes a man drop a package of fireworks, and scales fall on a woman far down the platform.",
+        "Cardozo (majority): no duty to her, so the railroad wins. Andrews (dissent): a duty was owed, and he couldn't say as a matter of law the injury wasn't proximately caused, so he'd let her verdict stand.",
+        "Her diagram puts universal duty on the Andrews side.",
+      ],
+    },
+    {
       id: "neg-injury", topic: "Ordinary duty", tag: "Negligence · injury", back: "Rule",
       q: "What establishes injury for negligence?",
       a: "Damage to body or property; economic loss within an exception to the economic loss rule; emotional injury within the NIED rules.",
@@ -740,17 +766,6 @@
       more: [
         "Picture it, chain holds: a landlord leaves a door's glass pane missing, and a jealous ex uses the gap to get in.",
         "Picture it, chain breaks: terrorists use fertilizer to bomb a building. The fertilizer makers aren't liable.",
-      ],
-    },
-    {
-      id: "palsgraf", topic: "Causation", tag: "Duty vs. policy cause", back: "Two views",
-      q: "Unforeseeable plaintiff: duty or proximate cause?",
-      elements: [
-        "Cardozo — no duty owed to P outside the foreseeable risk; the judge draws the line (question of law)",
-        "Andrews — duty is universal; the jury decides whether D was the proximate cause (question of fact)",
-      ],
-      more: [
-        "Picture it: a guard's push makes a man drop a package of fireworks, and scales fall on a woman far down the platform.",
       ],
     },
     
