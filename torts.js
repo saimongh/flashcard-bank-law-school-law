@@ -731,16 +731,63 @@
       ],
     },
     {
-      id: "cause-multiple-ds", topic: "Causation", tag: "Factual cause · alternate Ds", back: "Compare",
-      q: "Alternate causation: P can't tell which D did it",
+      id: "cause-multiple-ds", topic: "Causation", tag: "Factual cause · alternate Ds", back: "Rule",
+      q: "Two alternate Ds: P can't tell which one caused the harm",
+      a: "Alternative causation: the burden shifts to the Ds, each to absolve himself if he can.",
       elements: [
-        "Two alternate Ds — alternative causation: burden shifts to the Ds to disprove cause",
-        "Small industry — enterprise liability: burden shifts to the Ds",
-        "Large industry — market share liability: each D pays its market share unless it rebuts",
+        "Both Ds were negligent toward P",
+        "Only one caused the harm, and P can't tell which",
+        "One D proves it wasn't him — he's out, and the other D is liable for the whole",
+        "Neither can — both are jointly and severally liable for the whole. P can collect all of it from either one or from both, and the Ds work out any split between themselves",
       ],
       more: [
-        "Picture it, alternative: two hunters fire toward a third; one pellet hits his eye.",
-        "Picture it, market share: daughters harmed by a drug their mothers took years earlier, made by dozens of companies.",
+        "Picture it: two hunters fire toward P, who is uphill, and one pellet lodges in his eye. Neither can prove it wasn't his shot, so both are liable for all of P's damages.",
+        "Why: if one could escape, the other could too, and P would have no remedy. The Ds are in a far better position to show who did it.",
+      ],
+    },
+    {
+      id: "enterprise-liability", topic: "Causation", tag: "Factual cause · alternate Ds", back: "Rule",
+      q: "Enterprise liability",
+      a: "Small industry: the burden shifts to all the Ds to disprove cause.",
+      elements: [
+        "Small industry — a handful of makers, not countless producers",
+        "Ds jointly controlled the risk — e.g., followed an industry-wide safety standard",
+        "P proves by a preponderance that one of the Ds made the product",
+        "A D escapes only by showing its product couldn't have caused the injury. The rest can each be liable for the whole injury, because the shared standard itself caused it",
+      ],
+      more: [
+        "Picture it: children hurt by blasting caps with no warnings. Six makers, virtually the whole U.S. industry, handed safety labeling to their trade association.",
+      ],
+    },
+    {
+      id: "market-share", topic: "Causation", tag: "Factual cause · alternate Ds", back: "Rule",
+      q: "Market share liability",
+      a: "Large industry: each D pays its market share of the judgment, not the whole.",
+      elements: [
+        "Ds made an identical product (same formula)",
+        "P can't identify the maker, through no fault of P",
+        "P joins makers of a substantial share of the market",
+        "Each D pays the proportion of the judgment equal to its market share, unless it proves it couldn't have made P's product. Then it pays nothing",
+        "Joined Ds can cross-complain against makers P didn't sue",
+      ],
+      more: [
+        "Picture it: a daughter harmed by a miscarriage drug her mother took years earlier, made by about 200 companies. One maker was dismissed because it didn't make the drug until after she was born.",
+        "Why not enterprise liability: too many makers, no joint control of the risk, and the FDA set the standards. Shifting the whole burden risks pinning it on makers who sold none of it.",
+        "Dissent: Ds can't disprove cause any better than P can prove it, so this guarantees P wins on causation.",
+      ],
+    },
+    {
+      id: "multiple-sufficient", topic: "Causation", tag: "Factual cause · multiple Ds", back: "Rule",
+      q: "Multiple sufficient causes",
+      a: "Two Ds, either sufficient: but-for fails, so use the sufficiency test or NESS (necessary element of a sufficient set).",
+      elements: [
+        "Each act alone would have caused the same harm at the same time",
+        "Each is a factual cause, so the Ds are jointly and severally liable. P can sue any one or all of them for the entire loss",
+      ],
+      more: [
+        "Picture it: a brake inspector gets mesothelioma after breathing asbestos dust from two makers' brake linings, either exposure enough on its own.",
+        "Why: a D whose act could have caused the harm shouldn't escape because someone else's act could too. Otherwise P is worse off for having two tortfeasors instead of one.",
+        "Works even if one of the causes is innocent.",
       ],
     },
     {
